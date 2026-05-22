@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>私のキラキラする日は？</title>
+
+  <style>
+    body {
+      font-family: sans-serif;
+      background: linear-gradient(135deg, #ffe6f7, #fff8cc);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: 0;
+    }
+
+    .box {
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      text-align: center;
+    }
+
+    h1 {
+      color: #ff66aa;
+      margin-bottom: 20px;
+    }
+
+    button {
+      background: #ff66aa;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    button:hover {
+      background: #ff3388;
+    }
+
+    #answer {
+      margin-top: 25px;
+      font-size: 28px;
+      color: #ff3399;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>私のキラキラする日は？</h1>
+
+    <button onclick="showAnswer()">確認</button>
+
+    <div id="answer"></div>
+  </div>
+
+  <script>
+    function showAnswer() {
+      document.getElementById("answer").textContent = "毎日";
+    }
+  </script>
+
+</body>
+</html>
